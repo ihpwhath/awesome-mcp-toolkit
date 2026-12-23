@@ -43,6 +43,7 @@
 ### 云服务与 API (Cloud & APIs)
 * **[FastMCP](https://github.com/PrefectHQ/fastmcp)** - 高性能 Python 快速构建 MCP 服务器与 OAuth 代理框架。
 * **[Google SecOps MCP](https://security.googlecloudcommunity.com)** - 远程集成云安全与告警自动化。
+* **[OCTER Ads MCP](https://ads-mcp.octer.ai/zh/ads-mcp)** - 在 Codex、Claude Code 等客户端中查询并对比多个广告平台的花费、点击与转化，支持 OAuth 授权和账户只读权限。
 
 ---
 
