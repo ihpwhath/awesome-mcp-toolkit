@@ -43,6 +43,7 @@
 ### 云服务与 API (Cloud & APIs)
 * **[FastMCP](https://github.com/PrefectHQ/fastmcp)** - 高性能 Python 快速构建 MCP 服务器与 OAuth 代理框架。
 * **[Google SecOps MCP](https://security.googlecloudcommunity.com)** - 远程集成云安全与告警自动化。
+* **[Altworthy MCP](https://altworthy.com/agents)** - 在 Claude Code 或 Codex 中查找大型科技公司旗下应用的替代品，并按来源核对所有权、价格和软件许可。
 
 ---
 
